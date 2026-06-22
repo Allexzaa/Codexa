@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Icon.jpeg" alt="Codexa Logo" width="220" />
+  <img src="icon.jpeg" alt="Codexa Logo" width="220" />
   <h1>Codexa</h1>
   <p><strong>A terminal-native coding agent powered by local models — built for speed, privacy, and full control.</strong></p>
 
