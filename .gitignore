@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Project session state
+.cliide/
+
+# Logs
+/tmp/
+*.log
+
+# Internal dev notes (not for public repo)
+CLAUDE-MEMORY/
+CLAUDE-MEMORY.ini
+logs.ini
+logs/
+start-up/
+
+# Misc internal docs
+AGENT.md
+AGENT_PLAN_FLOW.md
+AGENT_WORKFLOW_ANALYSIS.md
+Testing.md
+inference-research.md
+image.md
+image-1.png
+Call_for_Solutions_AI_Coding_Capabilities.pdf
+claude-code-window.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
