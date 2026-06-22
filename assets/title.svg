@@ -1,0 +1,53 @@
+<svg width="520" height="90" viewBox="0 0 520 90" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#C084FC"/>
+      <stop offset="40%"  stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#67E8F9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow" x="-10%" y="-30%" width="120%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.75
+                0 0 0 0 0.51
+                0 0 0 0 0.99
+                0 0 0 0.6 0" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Glow layer -->
+  <text
+    x="260" y="68"
+    font-family="'Courier New', 'Lucida Console', 'Consolas', monospace"
+    font-size="72"
+    font-weight="900"
+    letter-spacing="12"
+    text-anchor="middle"
+    fill="url(#textGrad)"
+    filter="url(#softglow)"
+    opacity="0.7"
+  >CODEXA</text>
+
+  <!-- Main text -->
+  <text
+    x="260" y="68"
+    font-family="'Courier New', 'Lucida Console', 'Consolas', monospace"
+    font-size="72"
+    font-weight="900"
+    letter-spacing="12"
+    text-anchor="middle"
+    fill="url(#textGrad)"
+    filter="url(#glow)"
+  >CODEXA</text>
+</svg>
